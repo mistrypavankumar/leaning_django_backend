@@ -1,0 +1,7 @@
+venv
+backend/db.sqlite3 
+
+# correct below
+backend/products/__pycache__/
+backend/renthouse/__pycache__/
+*.pyc
